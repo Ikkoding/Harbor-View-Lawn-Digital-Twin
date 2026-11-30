@@ -1,0 +1,442 @@
+{
+  "groups": {
+    "Dog_1": {
+      "pivot": [
+        -45.222084045410156,
+        13.992081642150879,
+        3.505000114440918
+      ],
+      "members": [
+        "PROPOSED dog 1"
+      ]
+    },
+    "Dog_2": {
+      "pivot": [
+        -50.524688720703125,
+        11.187726974487305,
+        3.505000114440918
+      ],
+      "members": [
+        "PROPOSED dog 2"
+      ]
+    },
+    "Dog_3": {
+      "pivot": [
+        -47.673133850097656,
+        6.52979850769043,
+        3.505000114440918
+      ],
+      "members": [
+        "PROPOSED dog 3"
+      ]
+    },
+    "Food_Stand": {
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "PROPOSED food stand body",
+        "PROPOSED food stand sign",
+        "PROPOSED food stand sign text",
+        "PROPOSED menu board",
+        "PROPOSED menu board text",
+        "PROPOSED water fountain with cups (select to move)",
+        "PROPOSED water fountain sign text"
+      ]
+    },
+    "Furniture_Set_01": {
+      "pivot": [
+        -119.99723815917969,
+        -63.767974853515625,
+        3.526251792907715
+      ],
+      "members": [
+        "PROPOSED bistro table 01",
+        "PROPOSED chair 01-1",
+        "PROPOSED chair 01-2",
+        "PROPOSED chair 01-3"
+      ]
+    },
+    "Furniture_Set_02": {
+      "pivot": [
+        -115.28559112548828,
+        -63.50748825073242,
+        3.526251792907715
+      ],
+      "members": [
+        "PROPOSED bistro table 02",
+        "PROPOSED chair 02-1",
+        "PROPOSED chair 02-2",
+        "PROPOSED umbrella 02"
+      ]
+    },
+    "Furniture_Set_03": {
+      "pivot": [
+        -116.88267517089844,
+        -58.90181350708008,
+        3.526251792907715
+      ],
+      "members": [
+        "PROPOSED bistro table 03",
+        "PROPOSED chair 03-1",
+        "PROPOSED chair 03-2",
+        "PROPOSED chair 03-3",
+        "PROPOSED chair 03-4"
+      ]
+    },
+    "Furniture_Set_04": {
+      "pivot": [
+        -112.10668182373047,
+        -59.17900848388672,
+        3.526247978210449
+      ],
+      "members": [
+        "PROPOSED bistro table 04",
+        "PROPOSED chair 04-1",
+        "PROPOSED chair 04-2",
+        "PROPOSED chair 04-3",
+        "PROPOSED umbrella 04"
+      ]
+    },
+    "Furniture_Set_05": {
+      "pivot": [
+        -113.59688568115234,
+        -55.20008850097656,
+        3.526251792907715
+      ],
+      "members": [
+        "PROPOSED bistro table 05",
+        "PROPOSED chair 05-1",
+        "PROPOSED chair 05-2"
+      ]
+    },
+    "Furniture_Set_06": {
+      "pivot": [
+        -117.06696319580078,
+        -66.7559585571289,
+        3.5262556076049805
+      ],
+      "members": [
+        "PROPOSED bistro table 06",
+        "PROPOSED chair 06-1",
+        "PROPOSED chair 06-2",
+        "PROPOSED chair 06-3"
+      ]
+    },
+    "Furniture_Spare_1": {
+      "pivot": [
+        -122.83709716796875,
+        -67.10832214355469,
+        3.590320587158203
+      ],
+      "members": [
+        "PROPOSED spare chair 1"
+      ]
+    },
+    "Furniture_Spare_2": {
+      "pivot": [
+        -122.05026245117188,
+        -66.57293701171875,
+        3.5903244018554688
+      ],
+      "members": [
+        "PROPOSED spare chair 2"
+      ]
+    },
+    "Goose_1": {
+      "pivot": [
+        -37.30154037475586,
+        24.411958694458008,
+        3.421316146850586
+      ],
+      "members": [
+        "PROPOSED goose 1"
+      ]
+    },
+    "Goose_2": {
+      "pivot": [
+        -38.710411071777344,
+        22.826488494873047,
+        3.421316146850586
+      ],
+      "members": [
+        "PROPOSED goose 2"
+      ]
+    },
+    "Goose_3": {
+      "pivot": [
+        -39.54876708984375,
+        25.371278762817383,
+        3.421316146850586
+      ],
+      "members": [
+        "PROPOSED goose 3"
+      ]
+    },
+    "Goose_4": {
+      "pivot": [
+        -40.56980895996094,
+        23.63570213317871,
+        3.421316146850586
+      ],
+      "members": [
+        "PROPOSED goose 4"
+      ]
+    },
+    "Goose_5": {
+      "pivot": [
+        -35.62834930419922,
+        24.65882110595703,
+        3.421316146850586
+      ],
+      "members": [
+        "PROPOSED goose 5"
+      ]
+    },
+    "Goose_6": {
+      "pivot": [
+        -35.69063186645508,
+        27.580472946166992,
+        3.421316146850586
+      ],
+      "members": [
+        "PROPOSED goose 6"
+      ]
+    },
+    "Goose_7": {
+      "pivot": [
+        -40.567970275878906,
+        28.625925064086914,
+        3.421316146850586
+      ],
+      "members": [
+        "PROPOSED goose 7"
+      ]
+    },
+    "Goose_8": {
+      "pivot": [
+        -37.526771545410156,
+        22.09046173095703,
+        3.421316146850586
+      ],
+      "members": [
+        "PROPOSED goose 8"
+      ]
+    },
+    "Habitat_Design": {
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "PROPOSED dog park surface",
+        "PROPOSED dog park fence and gate",
+        "PROPOSED dog park entrance sign",
+        "PROPOSED dog park sign text",
+        "PROPOSED dog park sign subtext",
+        "PROPOSED dog park fence sign",
+        "PROPOSED dog park fence sign text",
+        "PROPOSED dog park fence sign.001",
+        "PROPOSED dog park fence sign text.001",
+        "PROPOSED dog park bench",
+        "PROPOSED dog water bowl",
+        "PROPOSED goose feeder",
+        "PROPOSED goose sign",
+        "PROPOSED goose sign text",
+        "PROPOSED goose sign subtext"
+      ]
+    },
+    "String_Lights": {
+      "pivot": [
+        0.0,
+        0.0,
+        0.0
+      ],
+      "members": [
+        "PROPOSED string lights poles",
+        "PROPOSED string lights bulbs",
+        "PROPOSED string lights wire"
+      ]
+    }
+  },
+  "anchors": {
+    "PROPOSED | Pier 1 Pavilion bakery (select to move)": [
+      95.04000091552734,
+      65.19000244140625,
+      3.450000047683716
+    ],
+    "ENTRANCE SIGNS | ALL THREE": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "ENTRANCE SIGN 01 | north entrance": [
+      -33.002159118652344,
+      -28.57870101928711,
+      7.7346272468566895
+    ],
+    "ENTRANCE SIGN 02 | east path entrance": [
+      -47.14418029785156,
+      -76.28431701660156,
+      5.692291736602783
+    ],
+    "ENTRANCE SIGN 03 | waterfront entrance": [
+      -93.80997467041016,
+      -48.07093811035156,
+      3.2970359325408936
+    ],
+    "PROPOSED | Harbor View food stand (select to move)": [
+      -122.12000274658203,
+      -71.15999603271484,
+      3.150005340576172
+    ],
+    "PROPOSED | movable table set 01 (select to move)": [
+      -119.99723815917969,
+      -63.767967224121094,
+      3.1500015258789062
+    ],
+    "PROPOSED | movable table set 02 (select to move)": [
+      -115.28559112548828,
+      -63.50749206542969,
+      3.1500015258789062
+    ],
+    "PROPOSED | movable table set 03 (select to move)": [
+      -116.88268280029297,
+      -58.90181350708008,
+      3.1500015258789062
+    ],
+    "PROPOSED | movable table set 04 (select to move)": [
+      -112.10668182373047,
+      -59.17900848388672,
+      3.1499977111816406
+    ],
+    "PROPOSED | movable table set 05 (select to move)": [
+      -113.59689331054688,
+      -55.2000846862793,
+      3.1500015258789062
+    ],
+    "PROPOSED | movable table set 06 (select to move)": [
+      -117.06697082519531,
+      -66.7559585571289,
+      3.150005340576172
+    ],
+    "PROPOSED | Dog park (select to move)": [
+      -48.21999740600586,
+      12.539998054504395,
+      3.1600000858306885
+    ],
+    "PROPOSED | Goose feeding area (select to move)": [
+      -38.31999206542969,
+      25.740001678466797,
+      3.036316394805908
+    ],
+    "PROPOSED | Picnic blanket rental stand (select to move)": [
+      -44.0,
+      -35.0,
+      6.735824108123779
+    ],
+    "PROPOSED | Blanket group 1 (select to move)": [
+      -68.0,
+      -48.0,
+      4.899101257324219
+    ],
+    "PROPOSED | Blanket group 2 (select to move)": [
+      -52.0,
+      -47.0,
+      5.958099365234375
+    ],
+    "PROPOSED | Blanket group 3 (select to move)": [
+      -43.0,
+      -54.0,
+      6.389213562011719
+    ],
+    "PROPOSED | Blanket group 4 (select to move)": [
+      -70.0,
+      -63.0,
+      4.864707946777344
+    ],
+    "PROPOSED | Blanket group 5 (select to move)": [
+      -46.0,
+      -65.0,
+      6.006980895996094
+    ],
+    "PROPOSED | Blanket group 6 (select to move)": [
+      -58.0,
+      -71.0,
+      5.344673156738281
+    ],
+    "PROPOSED | Blanket group 7 (select to move)": [
+      -97.992431640625,
+      -64.91575622558594,
+      3.415924072265625
+    ],
+    "PROPOSED | Blanket group 8 (select to move)": [
+      -82.63531494140625,
+      -61.88793182373047,
+      4.095188140869141
+    ],
+    "PROPOSED | Blanket group 9 (select to move)": [
+      -78.17857360839844,
+      -51.16604232788086,
+      4.676258087158203
+    ],
+    "PROPOSED | Blanket group 10 (select to move)": [
+      -93.84634399414062,
+      -53.7838249206543,
+      3.4675369262695312
+    ],
+    "PROPOSED | Blanket group 11 (select to move)": [
+      -54.71976852416992,
+      -38.2337532043457,
+      5.777751922607422
+    ],
+    "PROPOSED | Blanket group 12 (select to move)": [
+      -35.467288970947266,
+      -65.66205596923828,
+      6.420665740966797
+    ],
+    "PROPOSED | Blanket group 13 (select to move)": [
+      -33.541934967041016,
+      -38.62452697753906,
+      7.014137268066406
+    ],
+    "PROPOSED | Blanket group 14 (select to move)": [
+      -22.137784957885742,
+      -44.86044692993164,
+      7.413055419921875
+    ],
+    "PROPOSED | Blanket group 15 (select to move)": [
+      -29.801353454589844,
+      -52.57170104980469,
+      6.961616516113281
+    ],
+    "PROPOSED | Blanket group 16 (select to move)": [
+      -63.24817657470703,
+      -40.4865608215332,
+      5.449184417724609
+    ],
+    "Harbor_View_Art_Fountain_Scale": [
+      -58.0,
+      -57.0,
+      5.522928237915039
+    ],
+    "PROPOSED | Pier 1 playground (select to move)": [
+      26.0,
+      102.0,
+      3.299999952316284
+    ],
+    "PROPOSED | Pier 1 playground fence and planting (select to move)": [
+      26.0,
+      102.0,
+      0.0
+    ],
+    "PROPOSED | Pier 1 railing and pavilion planting (select to move)": [
+      60.0,
+      100.0,
+      0.0
+    ]
+  }
+}

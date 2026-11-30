@@ -53,7 +53,10 @@ def configure(preset):
         return actor
 
     elevation, azimuth, lux, kelvin, sky_intensity, fixtures = PRESETS[preset]
-    folder = "Lighting/TimeOfDay"
+    afterglow = preset == "Golden Hour" and os.environ.get("HARBOR_SUNSET_PHASE") == "Afterglow"
+    if afterglow:
+        elevation, azimuth, lux, kelvin, sky_intensity, fixtures = -3, 272, 900, 4200, 0.38, 1150
+    folder = "HarborViewLawn_2040/Lighting/Daylight"
     sun = ensure("HV_Sun", unreal.DirectionalLight, folder)
     # Angles are initial art-direction settings pending site north/solar validation.
     sun.set_actor_rotation(unreal.Rotator(pitch=-elevation, yaw=azimuth, roll=0), False)
@@ -74,6 +77,42 @@ def configure(preset):
         component.set_editor_property("attenuation_radius", 1300)
         component.set_editor_property("intensity", fixtures)
 
+    import json
+    from pathlib import Path
+    samples = Path(__file__).resolve().parents[1] / "Documentation" / "string-light-samples.json"
+    for i, point in enumerate(json.loads(samples.read_text()), 1):
+        light = ensure(f"HV_StringPool_{i:02}", unreal.PointLight, "HarborViewLawn_2040/Lighting/Nighttime", site_vector(point))
+        component = light.get_component_by_class(unreal.PointLightComponent)
+        component.set_editor_property("use_temperature", True)
+        component.set_editor_property("temperature", 2700)
+        component.set_editor_property("cast_shadows", False)
+        component.set_editor_property("attenuation_radius", 460)
+        component.set_editor_property("source_radius", 7)
+        component.set_editor_property("intensity", 110 if afterglow or preset == "Nighttime" else 0)
+
+    reflections = ensure("HV_RiverReflectionQuality", unreal.PostProcessVolume, "HarborViewLawn_2040/Environment/East River")
+    reflections.set_editor_property("unbound", True)
+    settings = reflections.get_editor_property("settings")
+    settings.set_editor_property("override_screen_space_reflection_quality", True)
+    settings.set_editor_property("screen_space_reflection_quality", 75)
+    settings.set_editor_property("override_screen_space_reflection_intensity", True)
+    settings.set_editor_property("screen_space_reflection_intensity", 85)
+    ev = 5.5 if afterglow else {"Daylight": 14.8, "Golden Hour": 12.8, "Nighttime": 5.0}[preset]
+    for prop in ("auto_exposure_min_brightness", "auto_exposure_max_brightness"):
+        settings.set_editor_property("override_" + prop, afterglow)
+        settings.set_editor_property(prop, ev)
+    settings.set_editor_property("override_auto_exposure_bias", True)
+    settings.set_editor_property("auto_exposure_bias", -1.0 if afterglow else -0.4)
+    reflections.set_editor_property("settings", settings)
+    fill = ensure("HV_TwilightFill", unreal.DirectionalLight, "HarborViewLawn_2040/Lighting/Golden Hour")
+    fill.set_actor_rotation(unreal.Rotator(pitch=-28, yaw=110, roll=0), False)
+    fill_component = fill.get_component_by_class(unreal.DirectionalLightComponent)
+    fill_component.set_editor_property("atmosphere_sun_light", False)
+    fill_component.set_editor_property("use_temperature", True)
+    fill_component.set_editor_property("temperature", 9200)
+    fill_component.set_editor_property("specular_scale", 0.15)
+    fill_component.set_editor_property("light_source_angle", 8.0)
+    fill_component.set_editor_property("intensity", 180 if afterglow else 0)
     if os.environ.get("HARBOR_CREATE_CAMERAS") == "1":
         for name, (position, target, focal_length) in SHOTS.items():
             if name in existing:
@@ -89,7 +128,13 @@ def configure(preset):
             settings.set_editor_property("manual_focus_distance", math.dist(position, target) * 100)
             component.set_editor_property("focus_settings", settings)
 
-    print(f"Applied {preset}")
+    from pathlib import Path
+    import runpy
+    dusk = runpy.run_path(str(Path(__file__).with_name("harbor_dusk.py")))
+    dusk["apply_dusk"](existing, preset, afterglow)
+    population = runpy.run_path(str(Path(__file__).with_name("harbor_population.py")))
+    population["apply_population"](existing, preset)
+    print(f"Applied {preset}, afterglow={afterglow}")
     if os.environ.get("HARBOR_SAVE_CINEMATICS") == "1":
         levels = unreal.get_editor_subsystem(unreal.LevelEditorSubsystem)
         if not levels.save_current_level():

@@ -1,0 +1,142 @@
+{
+  "HarborViewLawn_2040/Environment/Terrain": [
+    "Terrain"
+  ],
+  "HarborViewLawn_2040/Environment/Paths & Shoreline": [
+    "PathsAndShoreline",
+    "PlaygroundAndRailings"
+  ],
+  "HarborViewLawn_2040/Environment/Vegetation": [
+    "Trees",
+    "Understory"
+  ],
+  "HarborViewLawn_2040/Environment/East River": [
+    "EastRiver",
+    "HV_RiverReflectionQuality"
+  ],
+  "HarborViewLawn_2040/Environment/Manhattan Skyline": [
+    "ManhattanSkyline",
+    "BuiltContext"
+  ],
+  "HarborViewLawn_2040/Interventions/Picnic Rental & Food Stand": [
+    "PicnicRental",
+    "Food_Stand",
+    "Interact PROPOSED | Harbor View food stand (select to move)",
+    "Interact PROPOSED | Picnic blanket rental stand (select to move)"
+  ],
+  "HarborViewLawn_2040/Interventions/Wayfinding & Landmark": [
+    "WayfindingAndLandmark",
+    "Interact ENTRANCE SIGN 01 | north entrance",
+    "Interact ENTRANCE SIGN 02 | east path entrance",
+    "Interact ENTRANCE SIGN 03 | waterfront entrance",
+    "Interact Harbor_View_Art_Fountain_Scale"
+  ],
+  "HarborViewLawn_2040/Lighting/Nighttime": [
+    "Fixtures",
+    "HV_WaterfrontPreview_01",
+    "HV_WaterfrontPreview_02",
+    "HV_WaterfrontPreview_03",
+    "String_Lights",
+    "HV_StringPool_01",
+    "HV_StringPool_02",
+    "HV_StringPool_03",
+    "HV_StringPool_04",
+    "HV_StringPool_05",
+    "HV_StringPool_06",
+    "HV_StringPool_07",
+    "HV_StringPool_08",
+    "HV_StringPool_09",
+    "HV_StringPool_10",
+    "HV_StringPool_11",
+    "HV_StringPool_12",
+    "HV_StringPool_13",
+    "HV_StringPool_14"
+  ],
+  "HarborViewLawn_2040/Characters/People": [
+    "ExistingProxies",
+    "People route start",
+    "People route end",
+    "Cyclists route start",
+    "Cyclists route end"
+  ],
+  "HarborViewLawn_2040/Lighting/Daylight": [
+    "HV_Sun",
+    "HV_SkyAtmosphere",
+    "HV_SkyLight"
+  ],
+  "HarborViewLawn_2040/Cinematics/Camera Actors": [
+    "CAM_01_Establishing_Aerial",
+    "CAM_02_Arrival_Discovery",
+    "CAM_03_Picnic_Rental",
+    "CAM_04_Landmark_Wayfinding",
+    "CAM_05_Nighttime_Experience",
+    "CAM_06_Dog_Park",
+    "CAM_07_Wildlife_Coexistence",
+    "CAM_08_Food_Social_Activity",
+    "CAM_09_Flexible_Waterfront_Seating",
+    "CAM_10_Everyone_Belongs"
+  ],
+  "HarborViewLawn_2040/Characters/Dogs": [
+    "Dog_1",
+    "Dog_2",
+    "Dog_3",
+    "Dogs route start",
+    "Dogs route end"
+  ],
+  "HarborViewLawn_2040/Interventions/Movable Furniture": [
+    "Furniture_Set_01",
+    "Furniture_Set_02",
+    "Furniture_Set_03",
+    "Furniture_Set_04",
+    "Furniture_Set_05",
+    "Furniture_Set_06",
+    "Furniture_Spare_1",
+    "Furniture_Spare_2",
+    "Interact PROPOSED | movable table set 01 (select to move)",
+    "Interact PROPOSED | movable table set 02 (select to move)",
+    "Interact PROPOSED | movable table set 03 (select to move)",
+    "Interact PROPOSED | movable table set 04 (select to move)",
+    "Interact PROPOSED | movable table set 05 (select to move)",
+    "Interact PROPOSED | movable table set 06 (select to move)"
+  ],
+  "HarborViewLawn_2040/Characters/Geese": [
+    "Goose_1",
+    "Goose_2",
+    "Goose_3",
+    "Goose_4",
+    "Goose_5",
+    "Goose_6",
+    "Goose_7",
+    "Goose_8",
+    "Geese route start",
+    "Geese route end"
+  ],
+  "HarborViewLawn_2040/Interventions/Dog Park & Wildlife Habitat": [
+    "Habitat_Design"
+  ],
+  "HarborViewLawn_2040/Lighting/Golden Hour": [
+    "Folder Guide - Golden Hour"
+  ],
+  "HarborViewLawn_2040/Cinematics/Future Sequences": [
+    "Folder Guide - Future Sequences"
+  ],
+  "HarborViewLawn_2040/Characters/Birds & Squirrels": [
+    "Folder Guide - Birds & Squirrels",
+    "Squirrels route start",
+    "Squirrels route end",
+    "Birds route start",
+    "Birds route end"
+  ],
+  "HarborViewLawn_2040/Materials": [
+    "Folder Guide - Materials"
+  ],
+  "HarborViewLawn_2040/Blueprints": [
+    "Folder Guide - Blueprints"
+  ],
+  "HarborViewLawn_2040/Scripts": [
+    "Folder Guide - Scripts"
+  ],
+  "HarborViewLawn_2040/Documentation": [
+    "Folder Guide - Documentation"
+  ]
+}

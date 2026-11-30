@@ -1,4 +1,6 @@
-# Harbor View Lawn 2040 working level
+# Initial working level
+
+For the current layout, separated characters and furniture, route previews, and updated lighting controls see the [2040 project guide](../README.md). The following describes the initial grouped import.
 
 Open `HarborViewLawn/HarborViewLawn.uproject` in Unreal Engine 5.8. In the Content Browser, open `/Game/HarborViewLawn_2040/Maps/HarborViewLawn_2040`. The older map remains available in the repository. Run `git lfs pull` after checking out the feature branch.
 
