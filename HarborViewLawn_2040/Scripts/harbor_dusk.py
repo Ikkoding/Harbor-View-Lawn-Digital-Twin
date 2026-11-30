@@ -40,13 +40,8 @@ def surface(name, color, roughness, code, output):
 
 def apply_dusk(actors, preset, afterglow):
     active=preset=="Nighttime" or afterglow
-    window=surface("M_WindowBands_AtDusk",(0.075,0.084,0.10),0.38,
-        """float2 uv=float2((P.x+P.y)/310.,P.z/340.); float2 cell=floor(uv);
-float seed=frac(sin(dot(cell,float2(23.1,37.7)))*29874.);
-float2 f=abs(frac(uv)-0.5); float2 aa=max(fwidth(uv),0.01);
-float2 m=1.-smoothstep(float2(.24,.29)-aa,float2(.24,.29)+aa,f);
-return float3(1.,.62,.32)*m.x*m.y*step(.61,seed)*(1.+2.*seed);""",
-        unreal.MaterialProperty.MP_EMISSIVE_COLOR)
+    window=unreal.load_asset(ROOT+"/MI_Manhattan_CurtainWall_Night")
+    assert window, "Install the building facade materials before switching lighting"
     bulb=surface("M_WarmString_On",(.85,.68,.41),.32,
         "return float3(11.,6.0,2.4)+0.*P+0.*T;",unreal.MaterialProperty.MP_EMISSIVE_COLOR)
     water=surface("M_EastRiver_Ripple",(.025,.065,.075),.16,
