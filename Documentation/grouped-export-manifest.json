@@ -1,0 +1,61 @@
+{
+  "groups": {
+    "Environment/Terrain": {
+      "file": "Environment_Terrain.fbx",
+      "objects": 2
+    },
+    "Environment/PathsAndShoreline": {
+      "file": "Environment_PathsAndShoreline.fbx",
+      "objects": 1346
+    },
+    "Environment/Vegetation/Trees": {
+      "file": "Environment_Vegetation_Trees.fbx",
+      "objects": 850
+    },
+    "Environment/Vegetation/Understory": {
+      "file": "Environment_Vegetation_Understory.fbx",
+      "objects": 2431
+    },
+    "Environment/EastRiver": {
+      "file": "Environment_EastRiver.fbx",
+      "objects": 5
+    },
+    "Environment/ManhattanSkyline": {
+      "file": "Environment_ManhattanSkyline.fbx",
+      "objects": 14
+    },
+    "Environment/BuiltContext": {
+      "file": "Environment_BuiltContext.fbx",
+      "objects": 256
+    },
+    "Interventions/PicnicRental": {
+      "file": "Interventions_PicnicRental.fbx",
+      "objects": 106
+    },
+    "Interventions/FoodAndMovableFurniture": {
+      "file": "Interventions_FoodAndMovableFurniture.fbx",
+      "objects": 37
+    },
+    "Interventions/WayfindingAndLandmark": {
+      "file": "Interventions_WayfindingAndLandmark.fbx",
+      "objects": 59
+    },
+    "Interventions/DogParkAndWildlifeHabitat": {
+      "file": "Interventions_DogParkAndWildlifeHabitat.fbx",
+      "objects": 26
+    },
+    "Interventions/PlaygroundAndRailings": {
+      "file": "Interventions_PlaygroundAndRailings.fbx",
+      "objects": 50
+    },
+    "Lighting/Fixtures": {
+      "file": "Lighting_Fixtures.fbx",
+      "objects": 349
+    },
+    "Characters/ExistingProxies": {
+      "file": "Characters_ExistingProxies.fbx",
+      "objects": 39
+    }
+  },
+  "unassigned_visible_objects": []
+}
