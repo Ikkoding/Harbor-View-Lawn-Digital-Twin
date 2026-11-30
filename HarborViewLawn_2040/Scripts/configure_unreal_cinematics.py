@@ -8,7 +8,7 @@ import unreal
 LEVEL = "/Game/HarborViewLawn_2040/Maps/HarborViewLawn_2040"
 PRESETS = {
     "Daylight": (48, 228, 75000, 5800, 0.8, 0),
-    "Golden Hour": (8, 266, 12000, 3900, 0.5, 0),
+    "Golden Hour": (10, 266, 9500, 4650, 0.85, 0),
     "Nighttime": (22, 146, 0.3, 8200, 0.12, 1600),
 }
 
@@ -63,6 +63,8 @@ def configure(preset):
     sun.get_component_by_class(unreal.DirectionalLightComponent).set_editor_property("intensity", lux)
     sun.get_component_by_class(unreal.DirectionalLightComponent).set_editor_property("use_temperature", True)
     sun.get_component_by_class(unreal.DirectionalLightComponent).set_editor_property("temperature", kelvin)
+    sun.get_component_by_class(unreal.DirectionalLightComponent).set_editor_property("light_source_angle", 1.1)
+    sun.get_component_by_class(unreal.DirectionalLightComponent).set_editor_property("contact_shadow_length", 0.04)
     sun.get_component_by_class(unreal.DirectionalLightComponent).set_editor_property("atmosphere_sun_light", True)
     ensure("HV_SkyAtmosphere", unreal.SkyAtmosphere, folder)
     sky = ensure("HV_SkyLight", unreal.SkyLight, folder)
@@ -102,7 +104,8 @@ def configure(preset):
         settings.set_editor_property("override_" + prop, afterglow)
         settings.set_editor_property(prop, ev)
     settings.set_editor_property("override_auto_exposure_bias", True)
-    settings.set_editor_property("auto_exposure_bias", -1.0 if afterglow else -0.4)
+    bias = -1.0 if afterglow else (-1.65 if preset == "Golden Hour" else -0.4)
+    settings.set_editor_property("auto_exposure_bias", bias)
     reflections.set_editor_property("settings", settings)
     fill = ensure("HV_TwilightFill", unreal.DirectionalLight, "HarborViewLawn_2040/Lighting/Golden Hour")
     fill.set_actor_rotation(unreal.Rotator(pitch=-28, yaw=110, roll=0), False)
@@ -112,7 +115,7 @@ def configure(preset):
     fill_component.set_editor_property("temperature", 9200)
     fill_component.set_editor_property("specular_scale", 0.15)
     fill_component.set_editor_property("light_source_angle", 8.0)
-    fill_component.set_editor_property("intensity", 180 if afterglow else 0)
+    fill_component.set_editor_property("intensity", 180 if afterglow else (260 if preset == "Golden Hour" else 0))
     if os.environ.get("HARBOR_CREATE_CAMERAS") == "1":
         for name, (position, target, focal_length) in SHOTS.items():
             if name in existing:

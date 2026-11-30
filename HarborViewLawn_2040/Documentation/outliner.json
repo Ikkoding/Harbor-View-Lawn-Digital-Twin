@@ -52,13 +52,6 @@
     "HV_StringPool_13",
     "HV_StringPool_14"
   ],
-  "HarborViewLawn_2040/Characters/People": [
-    "ExistingProxies",
-    "People route start",
-    "People route end",
-    "Cyclists route start",
-    "Cyclists route end"
-  ],
   "HarborViewLawn_2040/Lighting/Daylight": [
     "HV_Sun",
     "HV_SkyAtmosphere",
@@ -115,7 +108,8 @@
     "Habitat_Design"
   ],
   "HarborViewLawn_2040/Lighting/Golden Hour": [
-    "Folder Guide - Golden Hour"
+    "Folder Guide - Golden Hour",
+    "HV_TwilightFill"
   ],
   "HarborViewLawn_2040/Cinematics/Future Sequences": [
     "Folder Guide - Future Sequences"
@@ -138,5 +132,37 @@
   ],
   "HarborViewLawn_2040/Documentation": [
     "Folder Guide - Documentation"
+  ],
+  "HarborViewLawn_2040/Characters/People": [
+    "People route start",
+    "People route end",
+    "Cyclists route start",
+    "Cyclists route end",
+    "Pedestrian 01",
+    "Pedestrian 02",
+    "Pedestrian 03",
+    "Pedestrian 04",
+    "Pedestrian 05",
+    "Pedestrian 06",
+    "Pedestrian 07",
+    "Pedestrian 08",
+    "Pedestrian 09",
+    "Pedestrian 10",
+    "Pedestrian 11",
+    "Pedestrian 12",
+    "Pedestrian 13",
+    "Pedestrian 14",
+    "Pedestrian 15",
+    "Pedestrian 16",
+    "Pedestrian 17",
+    "Pedestrian 18",
+    "Pedestrian 19",
+    "Pedestrian 20",
+    "Pedestrian 21",
+    "Pedestrian 22",
+    "Pedestrian 23",
+    "Pedestrian 24",
+    "Pedestrian 25",
+    "Park bicycles and cyclists"
   ]
 }
