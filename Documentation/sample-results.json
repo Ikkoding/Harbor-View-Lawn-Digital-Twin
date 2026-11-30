@@ -1,0 +1,26 @@
+[
+  {
+    "source": "USGS terrain | 3m display mesh | NAVD88",
+    "faces_before": 99360,
+    "degenerate_faces_removed": 1609,
+    "triangles": 97751,
+    "edges_with_more_than_two_faces": 1,
+    "inconsistent_manifold_edges": 235
+  },
+  {
+    "source": "East River extended display plane | not bathymetry",
+    "faces_before": 6,
+    "degenerate_faces_removed": 4,
+    "triangles": 4,
+    "edges_with_more_than_two_faces": 0,
+    "inconsistent_manifold_edges": 0
+  },
+  {
+    "source": "Raised waterfront quay face | corrected level promenade",
+    "faces_before": 11,
+    "degenerate_faces_removed": 0,
+    "triangles": 22,
+    "edges_with_more_than_two_faces": 0,
+    "inconsistent_manifold_edges": 0
+  }
+]
