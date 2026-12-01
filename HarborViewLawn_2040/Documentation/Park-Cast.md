@@ -1,10 +1,12 @@
 # Park cast
 
-The 2040 level places 46 character actors using 26 shared, textured static meshes. The family mesh includes four people. The original bicycles are separate from the riders. Two commuters stand beside their bicycles.
+The 2040 level places 50 character actors using 30 shared, textured static meshes. The family mesh includes four people. The original bicycles are separate from the riders. Two commuters stand beside their bicycles.
 
 [Review material colors in UE](Previews/Park-Cast-UE.jpg) · [Role and placement inventory](park-cast.json)
 
-## Model sources
+[Current dog park models and sources](../Characters/Dogs/README.md)
+
+## Original park cast sources
 
 The following Innerscene library models are published under CC0. The scene uses adapted static poses. The UE review image uses the base color buffer.
 - [Runner](https://www.innerscene.com/tools/library/3d-parts/runner-mid-stride-3d-person-for-a-treadmill-00843a64)
@@ -29,3 +31,4 @@ The following Innerscene library models are published under CC0. The scene uses 
 - [Maintenance](https://www.innerscene.com/tools/library/3d-parts/drew-3d-person-construction-worker-with-hard-hat-and-hi-vis-a4aa98af)
 
 For a rebuild from the previous two-visitor Blender scene, copy park-cast-sources.json to assets.json in the PARK_CAST working folder. Download each source as its key plus .glb. Run prepare_park_cast.py in Blender, build_park_cast.py against the previous scene and install_park_cast.py in the UE level.
+

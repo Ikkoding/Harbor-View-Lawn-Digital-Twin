@@ -417,41 +417,41 @@
   },
   {
     "label": "Dog_1",
-    "model": "DogStanding",
+    "model": "GoldenRetriever",
     "group": "Dogs",
     "role": "dog",
     "position": [
-      -45.21999740600586,
-      14.039997100830078,
-      3.505000114440918
+      -45.22,
+      14.04,
+      3.505
     ],
-    "yaw": 2.4924409854533702,
+    "yaw": 20,
     "scale": 1
   },
   {
     "label": "Dog_2",
-    "model": "DogSmall",
+    "model": "Corgi",
     "group": "Dogs",
     "role": "dog",
     "position": [
-      -50.519996643066406,
-      11.139998435974121,
-      3.1600000858306885
+      -50.52,
+      11.14,
+      3.16
     ],
-    "yaw": -95.62021683283399,
+    "yaw": -60,
     "scale": 1
   },
   {
     "label": "Dog_3",
-    "model": "DogSeated",
+    "model": "Pug",
     "group": "Dogs",
     "role": "dog",
     "position": [
-      -47.71999740600586,
-      6.5399980545043945,
-      3.1600000858306885
+      -47.72,
+      7.74,
+      3.16
     ],
-    "yaw": 12.278350179402306,
+    "yaw": 30,
     "scale": 1
   },
   {
@@ -595,6 +595,58 @@
       3.4990594387054443
     ],
     "yaw": 40.10704565915762,
+    "scale": 1
+  },
+  {
+    "label": "Dog_4",
+    "model": "Dachshund",
+    "group": "Dogs",
+    "role": "dog",
+    "position": [
+      -49.1,
+      15.1,
+      3.16
+    ],
+    "yaw": 115,
+    "scale": 1
+  },
+  {
+    "label": "Dog_5",
+    "model": "FrenchBulldog",
+    "group": "Dogs",
+    "role": "dog",
+    "position": [
+      -46.4,
+      11.5,
+      3.16
+    ],
+    "yaw": -120,
+    "scale": 1
+  },
+  {
+    "label": "Dog_6",
+    "model": "Labrador",
+    "group": "Dogs",
+    "role": "dog",
+    "position": [
+      -52.2,
+      9.5,
+      3.16
+    ],
+    "yaw": 68,
+    "scale": 1
+  },
+  {
+    "label": "Dog_7",
+    "model": "Husky",
+    "group": "Dogs",
+    "role": "dog",
+    "position": [
+      -46.8,
+      17.5,
+      3.16
+    ],
+    "yaw": -32,
     "scale": 1
   }
 ]
