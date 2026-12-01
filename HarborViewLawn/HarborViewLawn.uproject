@@ -4,6 +4,7 @@
 	"Category": "",
 	"Description": "",
 	"Plugins": [
+		{ "Name": "MovieRenderPipeline", "Enabled": true },
 		{
 			"Name": "ModelingToolsEditorMode",
 			"Enabled": true,
