@@ -1,0 +1,600 @@
+[
+  {
+    "label": "Pedestrian 01",
+    "model": "Student",
+    "group": "People",
+    "role": "Student",
+    "position": [
+      -8.343905448913574,
+      -63.06650161743164,
+      5.574338912963867
+    ],
+    "yaw": 56.2483392680096,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 02",
+    "model": "LocalRowan",
+    "group": "People",
+    "role": "Local resident",
+    "position": [
+      -25.593185424804688,
+      -68.76517486572266,
+      6.611161708831787
+    ],
+    "yaw": 45.15638867857028,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 03",
+    "model": "Runner",
+    "group": "People",
+    "role": "Runner",
+    "position": [
+      -15.095703125,
+      -89.3171157836914,
+      3.5821692943573
+    ],
+    "yaw": -144.45818675706786,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 04",
+    "model": "Senior",
+    "group": "People",
+    "role": "Visitor with cane",
+    "position": [
+      -34.48899841308594,
+      -79.93000793457031,
+      5.896363735198975
+    ],
+    "yaw": 87.96103394287844,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 05",
+    "model": "Wheelchair",
+    "group": "People",
+    "role": "Wheelchair user",
+    "position": [
+      -96.43,
+      -37.03,
+      3.17
+    ],
+    "yaw": -127.19086747862866,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 06",
+    "model": "Family",
+    "group": "People",
+    "role": "Parents and children",
+    "position": [
+      51.23715591430664,
+      115.66244506835938,
+      3.154600143432617
+    ],
+    "yaw": -65.6744340396395,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 07",
+    "model": "LocalSage",
+    "group": "People",
+    "role": "Community participant",
+    "position": [
+      94.07853698730469,
+      63.272804260253906,
+      3.521970510482788
+    ],
+    "yaw": -107.49418651619933,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 08",
+    "model": "Sightseer",
+    "group": "People",
+    "role": "Photographer",
+    "position": [
+      42.87717056274414,
+      24.80792999267578,
+      4.078843593597412
+    ],
+    "yaw": -151.23802377251928,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 09",
+    "model": "Staff",
+    "group": "People",
+    "role": "Picnic rental staff",
+    "position": [
+      -42.29999923706055,
+      -34.20000076293945,
+      6.735824108123779
+    ],
+    "yaw": -65.16292117269724,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 10",
+    "model": "Runner",
+    "group": "People",
+    "role": "Runner",
+    "position": [
+      33.254302978515625,
+      -35.059993743896484,
+      3.8072218894958496
+    ],
+    "yaw": 19.613257031906794,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 11",
+    "model": "LocalMorgan",
+    "group": "People",
+    "role": "Dog owner",
+    "position": [
+      -46.71999740600586,
+      10.539998054504395,
+      3.1600000858306885
+    ],
+    "yaw": -142.55535069581566,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 12",
+    "model": "Vendor",
+    "group": "People",
+    "role": "Food vendor",
+    "position": [
+      -120.42000579833984,
+      -70.75999450683594,
+      3.150005340576172
+    ],
+    "yaw": 158.81385103384397,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 13",
+    "model": "LocalAvery",
+    "group": "People",
+    "role": "Local resident",
+    "position": [
+      -24.191617965698242,
+      16.248476028442383,
+      5.565019130706787
+    ],
+    "yaw": 3.0837755553039856,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 14",
+    "model": "LocalSage",
+    "group": "People",
+    "role": "Community participant",
+    "position": [
+      -5.550364971160889,
+      -80.55421447753906,
+      3.5615792274475098
+    ],
+    "yaw": -128.22840053431028,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 15",
+    "model": "Student",
+    "group": "People",
+    "role": "Student",
+    "position": [
+      -20.486591339111328,
+      -35.26485061645508,
+      7.687058925628662
+    ],
+    "yaw": -34.77159489465906,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 16",
+    "model": "LaptopWorker",
+    "group": "People",
+    "role": "Remote worker",
+    "position": [
+      -117.99723815917969,
+      -63.46796798706055,
+      3.1500015258789062
+    ],
+    "yaw": -142.41366525167294,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 17",
+    "model": "Sightseer",
+    "group": "People",
+    "role": "Waterfront visitor",
+    "position": [
+      -11.823188781738281,
+      52.76047134399414,
+      3.851778984069824
+    ],
+    "yaw": 29.2151642878674,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 18",
+    "model": "Picnic",
+    "group": "People",
+    "role": "Picnic group",
+    "position": [
+      -67.9000015258789,
+      -47.79999923706055,
+      4.899101257324219
+    ],
+    "yaw": 17.271521552326046,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 19",
+    "model": "Family",
+    "group": "People",
+    "role": "Parents and children",
+    "position": [
+      9.706526756286621,
+      102.91900634765625,
+      3.1550002098083496
+    ],
+    "yaw": -143.45576087372012,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 20",
+    "model": "Maintenance",
+    "group": "People",
+    "role": "Park maintenance",
+    "position": [
+      71.4453125,
+      65.23799896240234,
+      3.5216872692108154
+    ],
+    "yaw": -164.7143148540346,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 21",
+    "model": "LocalAvery",
+    "group": "People",
+    "role": "Couple",
+    "position": [
+      106.7153549194336,
+      45.379669189453125,
+      3.443232774734497
+    ],
+    "yaw": 68.60498134454683,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 22",
+    "model": "LocalMorgan",
+    "group": "People",
+    "role": "Couple",
+    "position": [
+      107.53535461425781,
+      45.379669189453125,
+      3.443232774734497
+    ],
+    "yaw": -287.49418651619936,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 23",
+    "model": "LocalRowan",
+    "group": "People",
+    "role": "Local resident",
+    "position": [
+      123.16265869140625,
+      64.12411499023438,
+      3.313400983810425
+    ],
+    "yaw": 15.831256637518383,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 24",
+    "model": "Wheelchair",
+    "group": "People",
+    "role": "Wheelchair user",
+    "position": [
+      74.78,
+      104.92,
+      3.17
+    ],
+    "yaw": -11.776229676342464,
+    "scale": 1
+  },
+  {
+    "label": "Pedestrian 25",
+    "model": "Senior",
+    "group": "People",
+    "role": "Visitor with cane",
+    "position": [
+      2.460038185119629,
+      55.576393127441406,
+      4.884873867034912
+    ],
+    "yaw": 28.96952677965165,
+    "scale": 1
+  },
+  {
+    "label": "Cyclist 01",
+    "model": "Cyclist",
+    "group": "People",
+    "role": "Cyclist",
+    "position": [
+      133.2600860595703,
+      74.03272247314453,
+      3.489133358001709
+    ],
+    "yaw": -335.5899471040846,
+    "scale": 1
+  },
+  {
+    "label": "Cyclist 02",
+    "model": "CyclistGreen",
+    "group": "People",
+    "role": "Cyclist",
+    "position": [
+      75.87648010253906,
+      43.660377502441406,
+      3.605611801147461
+    ],
+    "yaw": -256.2166192876899,
+    "scale": 1
+  },
+  {
+    "label": "Cyclist 03",
+    "model": "Student",
+    "group": "People",
+    "role": "Dismounted commuter",
+    "position": [
+      100.77550506591797,
+      38.458656311035156,
+      3.151350736618042
+    ],
+    "yaw": -276.10213449010257,
+    "scale": 1
+  },
+  {
+    "label": "Cyclist 04",
+    "model": "CyclistGreen",
+    "group": "People",
+    "role": "Cyclist",
+    "position": [
+      122.58769226074219,
+      50.32964324951172,
+      3.532136917114258
+    ],
+    "yaw": -326.3198640983816,
+    "scale": 1
+  },
+  {
+    "label": "Cyclist 05",
+    "model": "Cyclist",
+    "group": "People",
+    "role": "Cyclist",
+    "position": [
+      113.26978302001953,
+      41.458702087402344,
+      3.715705394744873
+    ],
+    "yaw": -294.30268300540814,
+    "scale": 1
+  },
+  {
+    "label": "Cyclist 06",
+    "model": "Student",
+    "group": "People",
+    "role": "Dismounted commuter",
+    "position": [
+      127.57853698730469,
+      62.32880401611328,
+      2.9855146408081055
+    ],
+    "yaw": -336.3895300294613,
+    "scale": 1
+  },
+  {
+    "label": "Cyclist 07",
+    "model": "Cyclist",
+    "group": "People",
+    "role": "Cyclist",
+    "position": [
+      87.97966766357422,
+      39.00223922729492,
+      3.14742374420166
+    ],
+    "yaw": -248.40937155690682,
+    "scale": 1
+  },
+  {
+    "label": "Dog_1",
+    "model": "DogStanding",
+    "group": "Dogs",
+    "role": "dog",
+    "position": [
+      -45.21999740600586,
+      14.039997100830078,
+      3.505000114440918
+    ],
+    "yaw": 2.4924409854533702,
+    "scale": 1
+  },
+  {
+    "label": "Dog_2",
+    "model": "DogSmall",
+    "group": "Dogs",
+    "role": "dog",
+    "position": [
+      -50.519996643066406,
+      11.139998435974121,
+      3.1600000858306885
+    ],
+    "yaw": -95.62021683283399,
+    "scale": 1
+  },
+  {
+    "label": "Dog_3",
+    "model": "DogSeated",
+    "group": "Dogs",
+    "role": "dog",
+    "position": [
+      -47.71999740600586,
+      6.5399980545043945,
+      3.1600000858306885
+    ],
+    "yaw": 12.278350179402306,
+    "scale": 1
+  },
+  {
+    "label": "Goose_1",
+    "model": "Goose",
+    "group": "Geese",
+    "role": "goose",
+    "position": [
+      -37.33999252319336,
+      24.380001068115234,
+      3.421316385269165
+    ],
+    "yaw": -39.728239269675214,
+    "scale": 1
+  },
+  {
+    "label": "Goose_2",
+    "model": "GooseRest",
+    "group": "Geese",
+    "role": "goose",
+    "position": [
+      -38.75999069213867,
+      22.82000160217285,
+      3.036316394805908
+    ],
+    "yaw": -7.454259285608585,
+    "scale": 1.04
+  },
+  {
+    "label": "Goose_3",
+    "model": "GooseForage",
+    "group": "Geese",
+    "role": "goose",
+    "position": [
+      -39.559993743896484,
+      25.420001983642578,
+      3.036316394805908
+    ],
+    "yaw": 77.02100383605314,
+    "scale": 1.0
+  },
+  {
+    "label": "Goose_4",
+    "model": "Goose",
+    "group": "Geese",
+    "role": "goose",
+    "position": [
+      -40.51999282836914,
+      23.640003204345703,
+      3.405916452407837
+    ],
+    "yaw": 175.06579439026908,
+    "scale": 0.96
+  },
+  {
+    "label": "Goose_5",
+    "model": "GooseRest",
+    "group": "Geese",
+    "role": "goose",
+    "position": [
+      -35.59999084472656,
+      24.700000762939453,
+      3.036316394805908
+    ],
+    "yaw": 124.55445544013877,
+    "scale": 0.92
+  },
+  {
+    "label": "Goose_6",
+    "model": "GooseForage",
+    "group": "Geese",
+    "role": "goose",
+    "position": [
+      -35.719993591308594,
+      27.540000915527344,
+      3.036316394805908
+    ],
+    "yaw": -54.039876147061435,
+    "scale": 1.04
+  },
+  {
+    "label": "Goose_7",
+    "model": "Goose",
+    "group": "Geese",
+    "role": "goose",
+    "position": [
+      -40.51999282836914,
+      28.64000129699707,
+      3.421316385269165
+    ],
+    "yaw": 163.64659236222153,
+    "scale": 1.0
+  },
+  {
+    "label": "Goose_8",
+    "model": "GooseRest",
+    "group": "Geese",
+    "role": "goose",
+    "position": [
+      -37.51999282836914,
+      22.14000129699707,
+      3.036316394805908
+    ],
+    "yaw": 97.7913837058193,
+    "scale": 0.96
+  },
+  {
+    "label": "Squirrel",
+    "model": "Squirrel",
+    "group": "Birds & Squirrels",
+    "role": "Squirrel",
+    "position": [
+      -33.66093063354492,
+      25.385271072387695,
+      3.4990594387054443
+    ],
+    "yaw": -17.188733853924695,
+    "scale": 1
+  },
+  {
+    "label": "Pigeon",
+    "model": "Pigeon",
+    "group": "Birds & Squirrels",
+    "role": "Pigeon",
+    "position": [
+      -32.46092987060547,
+      24.58527183532715,
+      3.4990594387054443
+    ],
+    "yaw": -120.32113697747289,
+    "scale": 1
+  },
+  {
+    "label": "Sparrow",
+    "model": "Sparrow",
+    "group": "Birds & Squirrels",
+    "role": "Sparrow",
+    "position": [
+      -34.360931396484375,
+      24.885271072387695,
+      3.4990594387054443
+    ],
+    "yaw": 40.10704565915762,
+    "scale": 1
+  }
+]

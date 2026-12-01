@@ -1,4 +1,6 @@
-# Visitor assets and material treatment
+# Previous visitor assets and material treatment
+
+[Current stakeholder and wildlife models](Park-Cast.md). This page documents the earlier two-visitor build.
 
 The level uses two static CC0 characters published by Innerscene, adapted from MakeHuman CC0 assets. The figures have embedded skin, hair and clothing textures. The Blender source stores the textures and shares the mesh data between visitors. The UE map places 25 separate actors on the previous foot positions and uses their previous heights and headings.
 
