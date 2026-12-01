@@ -1,10 +1,22 @@
 # Park cast
 
-The 2040 level places 50 character actors using 30 shared, textured static meshes. The family mesh includes four people. The original bicycles are separate from the riders. Two commuters stand beside their bicycles.
+The 2040 level places 87 character actors using 34 shared, textured static meshes. The family mesh includes four people. The original bicycles are separate from the riders. Two commuters stand beside their bicycles.
 
 [Review material colors in UE](Previews/Park-Cast-UE.jpg) · [Role and placement inventory](park-cast.json)
 
 [Current dog park models and sources](../Characters/Dogs/README.md)
+
+## Picnic blankets
+
+The 16 blankets host 38 individually placed guests. Six family groups include a child, and ten pairs use different seated, reaching and stretching poses. All five variants are textured static meshes. The blankets and picnic items are part of the PicnicRental mesh. People are separate actors under Characters/People.
+
+[Blender close-ups of two blanket groups](Previews/Picnic-Groups.jpg)
+
+Three additional models come from the Innerscene library. The child is adapted from Eli in the family model and the stretching visitor uses the existing Picnic mesh.
+
+- [PicnicJamie](https://www.innerscene.com/tools/library/3d-parts/jamie-3d-person-woman-seated-on-floor-1a124883)
+- [PicnicRest](https://www.innerscene.com/tools/library/3d-parts/sitting-with-knees-bent-3d-person-resting-c47749a7)
+- [PicnicReach](https://www.innerscene.com/tools/library/3d-parts/crouching-to-pick-up-3d-person-kneeling-reaching-e8f99a55)
 
 ## Original park cast sources
 

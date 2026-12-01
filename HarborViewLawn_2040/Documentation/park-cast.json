@@ -221,19 +221,6 @@
     "scale": 1
   },
   {
-    "label": "Pedestrian 18",
-    "model": "Picnic",
-    "group": "People",
-    "role": "Picnic group",
-    "position": [
-      -67.9000015258789,
-      -47.79999923706055,
-      4.899101257324219
-    ],
-    "yaw": 17.271521552326046,
-    "scale": 1
-  },
-  {
     "label": "Pedestrian 19",
     "model": "Family",
     "group": "People",
@@ -648,5 +635,537 @@
     ],
     "yaw": -32,
     "scale": 1
+  },
+  {
+    "label": "Pedestrian 18",
+    "model": "PicnicReach",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -67.90642547607422,
+      -48.911067962646484,
+      4.933253765106201
+    ],
+    "yaw": -185.86400404499727,
+    "scale": 1,
+    "blanket": 1
+  },
+  {
+    "label": "Picnic 01 guest 2",
+    "model": "PicnicJamie",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -68.47452545166016,
+      -47.38094711303711,
+      4.94037389755249
+    ],
+    "yaw": -37.47150629124615,
+    "scale": 1,
+    "blanket": 1
+  },
+  {
+    "label": "Picnic 01 guest 3",
+    "model": "PicnicChild",
+    "role": "Family picnic",
+    "group": "People",
+    "position": [
+      -67.97452545166016,
+      -46.997676849365234,
+      4.957953453063965
+    ],
+    "yaw": 1.4560373015461652,
+    "scale": 1,
+    "blanket": 1
+  },
+  {
+    "label": "Picnic 02 guest 1",
+    "model": "Picnic",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -52.09115982055664,
+      -47.81098175048828,
+      6.008173942565918
+    ],
+    "yaw": -173.58657400193314,
+    "scale": 1,
+    "blanket": 2
+  },
+  {
+    "label": "Picnic 02 guest 2",
+    "model": "PicnicJamie",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -51.90884017944336,
+      -46.18901824951172,
+      5.9709906578063965
+    ],
+    "yaw": 6.4134259980668515,
+    "scale": 1,
+    "blanket": 2
+  },
+  {
+    "label": "Picnic 03 guest 1",
+    "model": "Picnic",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -42.80542755126953,
+      -54.894954681396484,
+      6.4224982261657715
+    ],
+    "yaw": -192.26581741064516,
+    "scale": 1,
+    "blanket": 3
+  },
+  {
+    "label": "Picnic 03 guest 2",
+    "model": "PicnicJamie",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -43.19457244873047,
+      -53.105045318603516,
+      6.434391498565674
+    ],
+    "yaw": -12.265817410645129,
+    "scale": 1,
+    "blanket": 3
+  },
+  {
+    "label": "Picnic 04 guest 1",
+    "model": "PicnicJamie",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -70.23126220703125,
+      -62.22966384887695,
+      4.902009010314941
+    ],
+    "yaw": -16.710406448316593,
+    "scale": 1,
+    "blanket": 4
+  },
+  {
+    "label": "Picnic 04 guest 2",
+    "model": "PicnicReach",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -69.5645751953125,
+      -63.69021987915039,
+      4.921014308929443
+    ],
+    "yaw": -212.24573157215045,
+    "scale": 1,
+    "blanket": 4
+  },
+  {
+    "label": "Picnic 04 guest 3",
+    "model": "PicnicChild",
+    "role": "Family picnic",
+    "group": "People",
+    "position": [
+      -70.3820571899414,
+      -63.36445999145508,
+      4.877170085906982
+    ],
+    "yaw": -133.64954017109045,
+    "scale": 1,
+    "blanket": 4
+  },
+  {
+    "label": "Picnic 05 guest 1",
+    "model": "Picnic",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -45.47080612182617,
+      -65.85161590576172,
+      6.04599666595459
+    ],
+    "yaw": -211.8566530920603,
+    "scale": 1,
+    "blanket": 5
+  },
+  {
+    "label": "Picnic 05 guest 2",
+    "model": "PicnicReach",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -46.52919387817383,
+      -64.14838409423828,
+      6.047783374786377
+    ],
+    "yaw": -31.856653092060263,
+    "scale": 1,
+    "blanket": 5
+  },
+  {
+    "label": "Picnic 06 guest 1",
+    "model": "PicnicReach",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -57.93052291870117,
+      -70.18687438964844,
+      5.405500411987305
+    ],
+    "yaw": 4.883832454199176,
+    "scale": 1,
+    "blanket": 6
+  },
+  {
+    "label": "Picnic 06 guest 2",
+    "model": "Picnic",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -58.007415771484375,
+      -71.91583251953125,
+      5.364141941070557
+    ],
+    "yaw": -179.53603868465555,
+    "scale": 1,
+    "blanket": 6
+  },
+  {
+    "label": "Picnic 07 guest 1",
+    "model": "Picnic",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -97.14878845214844,
+      -65.26327514648438,
+      3.489292621612549
+    ],
+    "yaw": 112.38799964542277,
+    "scale": 1,
+    "blanket": 7
+  },
+  {
+    "label": "Picnic 07 guest 2",
+    "model": "PicnicJamie",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -98.83607482910156,
+      -64.5682373046875,
+      3.4119553565979004
+    ],
+    "yaw": -67.61200035457723,
+    "scale": 1,
+    "blanket": 7
+  },
+  {
+    "label": "Picnic 07 guest 3",
+    "model": "PicnicChild",
+    "role": "Family picnic",
+    "group": "People",
+    "position": [
+      -97.89630889892578,
+      -64.55636596679688,
+      3.460110664367676
+    ],
+    "yaw": 14.974057236737199,
+    "scale": 1,
+    "blanket": 7
+  },
+  {
+    "label": "Picnic 08 guest 1",
+    "model": "Picnic",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -81.91311645507812,
+      -61.82444381713867,
+      4.17828893661499
+    ],
+    "yaw": 84.97615204043412,
+    "scale": 1,
+    "blanket": 8
+  },
+  {
+    "label": "Picnic 08 guest 2",
+    "model": "PicnicRest",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -83.44606018066406,
+      -61.79470443725586,
+      4.088696479797363
+    ],
+    "yaw": -83.44042935487882,
+    "scale": 1,
+    "blanket": 8
+  },
+  {
+    "label": "Picnic 09 guest 1",
+    "model": "PicnicJamie",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -77.60211181640625,
+      -50.4543571472168,
+      4.793671607971191
+    ],
+    "yaw": 39.00719509373548,
+    "scale": 1,
+    "blanket": 9
+  },
+  {
+    "label": "Picnic 09 guest 2",
+    "model": "Picnic",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -78.2790298461914,
+      -51.939544677734375,
+      4.706585884094238
+    ],
+    "yaw": 187.3996928474866,
+    "scale": 1,
+    "blanket": 9
+  },
+  {
+    "label": "Picnic 10 guest 1",
+    "model": "PicnicJamie",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -94.29691314697266,
+      -54.42052459716797,
+      3.494551658630371
+    ],
+    "yaw": -144.71443245968106,
+    "scale": 1,
+    "blanket": 10
+  },
+  {
+    "label": "Picnic 10 guest 2",
+    "model": "PicnicRest",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -93.07328033447266,
+      -53.5223503112793,
+      3.5396127700805664
+    ],
+    "yaw": 71.31294092542255,
+    "scale": 1,
+    "blanket": 10
+  },
+  {
+    "label": "Picnic 10 guest 3",
+    "model": "PicnicChild",
+    "role": "Family picnic",
+    "group": "People",
+    "position": [
+      -94.64942932128906,
+      -53.82804489135742,
+      3.471705198287964
+    ],
+    "yaw": -93.15173395074359,
+    "scale": 1,
+    "blanket": 10
+  },
+  {
+    "label": "Picnic 11 guest 1",
+    "model": "PicnicJamie",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -54.66876220703125,
+      -37.41926193237305,
+      5.9013566970825195
+    ],
+    "yaw": 3.5833234550937285,
+    "scale": 1,
+    "blanket": 11
+  },
+  {
+    "label": "Picnic 11 guest 2",
+    "model": "PicnicReach",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -54.55449295043945,
+      -39.05295181274414,
+      5.800907611846924
+    ],
+    "yaw": -191.40653890458807,
+    "scale": 1,
+    "blanket": 11
+  },
+  {
+    "label": "Picnic 12 guest 1",
+    "model": "Picnic",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -34.73393249511719,
+      -65.92774200439453,
+      6.483943939208984
+    ],
+    "yaw": 109.9148013460264,
+    "scale": 1,
+    "blanket": 12
+  },
+  {
+    "label": "Picnic 12 guest 2",
+    "model": "PicnicReach",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -36.037147521972656,
+      -64.94507598876953,
+      6.456336975097656
+    ],
+    "yaw": -38.4776964077247,
+    "scale": 1,
+    "blanket": 12
+  },
+  {
+    "label": "Picnic 13 guest 1",
+    "model": "PicnicJamie",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -32.868804931640625,
+      -38.003482818603516,
+      7.1169257164001465
+    ],
+    "yaw": 47.304700142763735,
+    "scale": 1,
+    "blanket": 13
+  },
+  {
+    "label": "Picnic 13 guest 2",
+    "model": "PicnicRest",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -34.041778564453125,
+      -39.29426956176758,
+      7.008398056030273
+    ],
+    "yaw": 216.73470892193663,
+    "scale": 1,
+    "blanket": 13
+  },
+  {
+    "label": "Picnic 13 guest 3",
+    "model": "PicnicChild",
+    "role": "Family picnic",
+    "group": "People",
+    "position": [
+      -32.93543243408203,
+      -38.79497528076172,
+      7.082642555236816
+    ],
+    "yaw": 105.69719789651484,
+    "scale": 1,
+    "blanket": 13
+  },
+  {
+    "label": "Picnic 14 guest 1",
+    "model": "Picnic",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -21.529420852661133,
+      -45.34859848022461,
+      7.460532188415527
+    ],
+    "yaw": -231.25641264021934,
+    "scale": 1,
+    "blanket": 14
+  },
+  {
+    "label": "Picnic 14 guest 2",
+    "model": "PicnicReach",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -22.44574737548828,
+      -43.99791717529297,
+      7.463812828063965
+    ],
+    "yaw": -19.64891039397041,
+    "scale": 1,
+    "blanket": 14
+  },
+  {
+    "label": "Picnic 15 guest 1",
+    "model": "Picnic",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -30.580854415893555,
+      -52.543800354003906,
+      6.9700117111206055
+    ],
+    "yaw": -87.95013365813611,
+    "scale": 1,
+    "blanket": 15
+  },
+  {
+    "label": "Picnic 15 guest 2",
+    "model": "PicnicReach",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -29.021852493286133,
+      -52.59960174560547,
+      7.034045219421387
+    ],
+    "yaw": 92.04986634186389,
+    "scale": 1,
+    "blanket": 15
+  },
+  {
+    "label": "Picnic 16 guest 1",
+    "model": "PicnicReach",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -63.322628021240234,
+      -41.26300048828125,
+      5.449225425720215
+    ],
+    "yaw": -174.52282599772076,
+    "scale": 1,
+    "blanket": 16
+  },
+  {
+    "label": "Picnic 16 guest 2",
+    "model": "PicnicJamie",
+    "role": "Picnic guest",
+    "group": "People",
+    "position": [
+      -63.17372512817383,
+      -39.710121154785156,
+      5.5269575119018555
+    ],
+    "yaw": 5.477174002279248,
+    "scale": 1,
+    "blanket": 16
+  },
+  {
+    "label": "Picnic 16 guest 3",
+    "model": "PicnicChild",
+    "role": "Family picnic",
+    "group": "People",
+    "position": [
+      -62.54660415649414,
+      -39.77025604248047,
+      5.554775238037109
+    ],
+    "yaw": 44.40471759507157,
+    "scale": 1,
+    "blanket": 16
   }
 ]
