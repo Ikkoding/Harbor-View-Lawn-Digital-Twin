@@ -4,13 +4,24 @@
 	"Category": "",
 	"Description": "",
 	"Plugins": [
-		{ "Name": "MovieRenderPipeline", "Enabled": true },
+		{
+			"Name": "MovieRenderPipeline",
+			"Enabled": true
+		},
 		{
 			"Name": "ModelingToolsEditorMode",
 			"Enabled": true,
 			"TargetAllowList": [
 				"Editor"
 			]
+		},
+		{
+			"Name": "ModelContextProtocol",
+			"Enabled": true
+		},
+		{
+			"Name": "AllToolsets",
+			"Enabled": true
 		}
 	]
 }

@@ -45,6 +45,11 @@ float pane=saturate((.73-Surface.a)/.42);
 return pane*Night*step(.63,seed)*lerp(float3(.9,.55,.31),float3(.76,.79,.68),seed*seed)*(1.+seed);
 """
 
+DAYLIGHT_SHADOW = """
+float shade = 1. - smoothstep(0., 4500., P.z);
+return float3(0.74, 0.86, 0.98) * Surface.rgb * shade + Surface.rgb * (1. - shade);
+"""
+
 def custom(material, code, kind, pins):
     node=E.create_material_expression(material,unreal.MaterialExpressionCustom)
     items=[]
@@ -59,7 +64,7 @@ def custom(material, code, kind, pins):
         assert E.connect_material_expressions(source,"",node,name)
     return node
 
-def make(name, skyline=False, roof=False):
+def make(name, skyline=False, roof=False, daylight_shadow=False):
     material=unreal.load_asset(ROOT+"/"+name)
     if material:
         E.delete_all_material_expressions(material)
@@ -83,6 +88,10 @@ def make(name, skyline=False, roof=False):
             mask.set_editor_property(c,c in channels)
         assert E.connect_material_expressions(surface,"",mask,"")
         assert E.connect_material_property(mask,"",prop)
+    if daylight_shadow:
+        tint = custom(material, DAYLIGHT_SHADOW, unreal.CustomMaterialOutputType.CMOT_FLOAT3,
+                      {"P": pins["P"], "Surface": surface})
+        assert E.connect_material_property(tint, "", MP.MP_BASE_COLOR)
     if skyline:
         night=node(unreal.MaterialExpressionScalarParameter)
         night.set_editor_property("parameter_name","Night")
@@ -93,6 +102,11 @@ def make(name, skyline=False, roof=False):
     E.recompile_material(material)
     assert unreal.EditorAssetLibrary.save_loaded_asset(material,False)
     return material
+
+
+def make_daylight_skyline():
+    return make("M_Manhattan_CurtainWall_Daylight", skyline=True, daylight_shadow=True)
+
 
 def install():
     brooklyn=make("M_Pier1_BuildingFacade")
